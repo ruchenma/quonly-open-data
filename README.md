@@ -8,6 +8,7 @@ Open, reproducible measurements of how machines read the web. Published by [Quon
 |---|---|---|---|
 | SaaS AI-readiness benchmark | 40 SaaS homepages (20 US, 20 China) | 2026-12-08 | `data/us-saas-ai-readiness-2026-12.csv` |
 | robots.txt AI crawler audit | 5,000 Tranco domains | 2026-12-22 | `data/robots-ai-crawlers-5000-2026-12-22.csv` |
+| robots.txt AI crawler audit, earlier sample | 501 domains | 2026-12-22 | `data/robots-ai-crawlers-2026-12-22.csv` |
 | Entity consistency test | 288 LLM responses | 2026-12-15 | `data/entity-test-2026-12-15.csv` |
 
 All datasets are released under CC BY 4.0. See [Citation](#citation) and [Limitations](#limitations).
