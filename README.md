@@ -1,6 +1,6 @@
 # Quonly open data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25388501.svg)](https://doi.org/10.5281/zenodo.25388501)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727948.svg)](https://doi.org/10.5281/zenodo.25727948)
 
 Open, reproducible measurements of how machines read the web. Published by [Quonly](https://quonly.com).
 
@@ -70,7 +70,7 @@ Full write-up: [We fetched robots.txt from 5,000 top domains](https://quonly.com
 | Share of the full sample blocking training and retrieval | 13.7% |
 | robots.txt requests refused | 492 |
 | Refusals by response code | 480×403, 7×429, 2×418, 2×401, 1×451 |
-| Refusals by edge provider | Cloudflare 223, Akamai 114, unidentified 83 |
+| Refusals by edge provider | Cloudflare 223 (18.9% of Cloudflare-hosted), Akamai 114 (50.9% of Akamai-hosted), unidentified 83 |
 | Domains unreachable | 1,429 |
 | Of those, no A record at all | 986 |
 | Domains that never yielded a usable robots.txt | 1,921 (38.4%) |
