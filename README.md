@@ -1,6 +1,6 @@
 # Quonly open data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727948.svg)](https://doi.org/10.5281/zenodo.25727948)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727947.svg)](https://doi.org/10.5281/zenodo.25727947)
 
 Open, reproducible measurements of how machines read the web. Published by [Quonly](https://quonly.com).
 
