@@ -7,7 +7,7 @@ Open, reproducible measurements of how machines read the web. Published by [Quon
 | Dataset | Scope | Collected | File |
 |---|---|---|---|
 | SaaS AI-readiness benchmark | 40 SaaS homepages (20 US, 20 China) | 2026-12-08 | `data/us-saas-ai-readiness-2026-12.csv` |
-| robots.txt AI crawler audit | 5,000 Tranco domains | 2026-12-22 | `data/robots-audit-tranco-2026-12.csv` |
+| robots.txt AI crawler audit | 5,000 Tranco domains | 2026-12-22 | `data/robots-ai-crawlers-5000-2026-12-22.csv` |
 | Entity consistency test | 288 LLM responses | 2026-12-15 | `data/entity-test-2026-12-15.csv` |
 
 All datasets are released under CC BY 4.0. See [Citation](#citation) and [Limitations](#limitations).
@@ -87,6 +87,12 @@ Training crawlers (GPTBot, ClaudeBot, CCBot) collect data for model training. Re
 - `blocked` — an explicit `Disallow` rule matched the crawler's User-Agent
 - `allowed` — robots.txt served and no rule matched
 - `untested` — no robots.txt response (DNS failure, timeout, or refusal at the edge). Never scored as `allowed`.
+
+### Earlier, smaller sample
+
+A 501-domain run preceded this one and handled 403 differently: every 4xx counted as "no restrictions" per RFC 9309. Its retrieval-block share was 13.0%, against 13.7% here. The two are not comparable as a trend — the denominators differ, and so does the 403 rule.
+
+File: `data/robots-ai-crawlers-2026-12-22.csv`
 
 ---
 
