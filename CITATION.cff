@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Quonly open data
+message: If you use this data, please cite it as below.
+type: dataset
+authors:
+  - family-names: Ma
+    given-names: Ruchen
+    affiliation: Quonly
+    website: https://quonly.com
+date-released: 2026-12-22
+url: https://quonly.com/data
+license: CC-BY-4.0
