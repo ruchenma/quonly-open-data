@@ -1,5 +1,7 @@
 # Quonly open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25388501.svg)](https://doi.org/10.5281/zenodo.25388501)
+
 Open, reproducible measurements of how machines read the web. Published by [Quonly](https://quonly.com).
 
 | Dataset | Scope | Collected | File |
