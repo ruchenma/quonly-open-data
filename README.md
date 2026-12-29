@@ -65,7 +65,7 @@ Full write-up: [We fetched robots.txt from 5,000 top domains](https://quonly.com
 
 | Finding | Value |
 |---|---|
-| Domains blocking at least one AI training crawler | 19.1% (587 of 5,000) |
+| Domains blocking at least one AI training crawler | 19.1% (587 of 3,079) |
 | Of those, also blocking a retrieval crawler | 71.7% (421 / 587) |
 | Share of the full sample blocking training and retrieval | 13.7% |
 | robots.txt requests refused | 492 |
